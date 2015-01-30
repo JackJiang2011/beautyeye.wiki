@@ -48,12 +48,12 @@ public static void main(String[] args)
 
 #### [附录2]：有几种窗口边框类型？ 
 
-| *序号* | *窗口边框尖型* | *代码* | *BeautyEye中默认使用* | *效果图* |
+| *序号* | *窗口边框* | *代码* | *BeautyEye中默认使用* | *效果图* |
 | ---- | ---- | ---- | ---- | ---- |
-| 1 | 系统默认边框 | `FrameBorderStyle.osLookAndFeelDecorated` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x3.png) |
-| 2 | 强立体感半透明边框 | `FrameBorderStyle.translucencyAppleLike` | java1.6.0_u10及更高版本时 | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x4.png) ||
-| 3 | 弱立体感半透明边框 | `FrameBorderStyle.translucencySmallShadow` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x1.png) ||
-| 4 | 普通不透明边框 | `FrameBorderStyle.generalNoTranslucencyShadow` | java1.5版本时 | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x2.png) ||
+| 1 | 默认 | `FrameBorderStyle.osLookAndFeelDecorated` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x3.png) |
+| 2 | 强立体半透明 | `FrameBorderStyle.translucencyAppleLike` | java1.6.0_u10及更高 | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x4.png) ||
+| 3 | 弱立体感半透明 | `FrameBorderStyle.translucencySmallShadow` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x1.png) ||
+| 4 | 普通不透明 | `FrameBorderStyle.generalNoTranslucencyShadow` | java1.5 | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x2.png) ||
 
 #### [附录3]：如何使用不同颜色的按钮？ 
 
