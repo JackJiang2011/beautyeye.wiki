@@ -60,13 +60,13 @@ public static void main(String[] args)
 * <b>按钮样式1：</b><br>
 ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn2.png)<br>
 `btnInstance.setUI(new BEButtonUI().
-setNormalColor(BEButtonUI.NormalColor.normal));`  <br> 
+setNormalColor(BEButtonUI.NormalColor.normal));` <br>
 * <b>按钮样式2：</b><br>
 ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn1.png)<br>
-`btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.green));`
+`btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.green));`<br>
 * <b>按钮样式3：</b><br>
 ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn3.png)<br>
-`btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.lightBlue));`<br> 
+`btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.lightBlue));`<br>
 * <b>按钮样式4：</b><br>
 ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn4.png)<br>
 `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.blue));` 
