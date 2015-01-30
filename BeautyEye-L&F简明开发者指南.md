@@ -175,8 +175,9 @@ http://stackoverflow.com/questions/14374111/input-method-removes-transparent-eff
 #### [附录13]：win7平台下某些java版本上字体发虚的问题说明
 该问题具体请参见 issue 25
 
-*解决方案：*
+> *解决方案：*
 把默认的字体换成win7平台下默认的微软雅黑，则字体效果会大有改善。
+
 ```Java
 /** UIManager中UI字体相关的key */
 public static String[] DEFAULT_FONT  = new String[]{
