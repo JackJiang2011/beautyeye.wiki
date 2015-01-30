@@ -50,24 +50,24 @@ public static void main(String[] args)
 
 | *序号* | *窗口边框尖型* | *代码* | *BeautyEye中默认使用* | *效果图* |
 | ---- | ---- | ---- | ---- | ---- |
-| 1 | 系统默认边框 | `FrameBorderStyle.osLookAndFeelDecorated` |  | http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/x3.png |
-| 2 | 强立体感半透明边框 | `FrameBorderStyle.translucencyAppleLike` | java1.6.0_u10及更高版本时 | http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/x4.png ||
-| 3 | 弱立体感半透明边框 | `FrameBorderStyle.translucencySmallShadow` |  | http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/x1.png ||
-| 4 | 普通不透明边框 | `FrameBorderStyle.generalNoTranslucencyShadow` | java1.5版本时 | http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/x2.png ||
+| 1 | 系统默认边框 | `FrameBorderStyle.osLookAndFeelDecorated` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x3.png) |
+| 2 | 强立体感半透明边框 | `FrameBorderStyle.translucencyAppleLike` | java1.6.0_u10及更高版本时 | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x4.png) ||
+| 3 | 弱立体感半透明边框 | `FrameBorderStyle.translucencySmallShadow` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x1.png) ||
+| 4 | 普通不透明边框 | `FrameBorderStyle.generalNoTranslucencyShadow` | java1.5版本时 | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x2.png) ||
 
 #### [附录3]：如何使用不同颜色的按钮？ 
 
 | *序号* | *代码* | *BeautyEye中默认* | *效果图* |
 | ---- | ---- | ---- | ---- |
-| 1 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.normal));` | YES | http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/btn2.png |
-| 2 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.green));` |  | http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/btn1.png |
-| 3 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.lightBlue));` |  | http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/btn3.png |
-| 4 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.blue));` |  | http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/btn4.png |
-| 5 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.red));` |  | http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/btn5.png |
+| 1 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.normal));` | YES | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn2.png) |
+| 2 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.green));` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn1.png) |
+| 3 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.lightBlue));` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn3.png) |
+| 4 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.blue));` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn4.png) |
+| 5 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.red));` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn5.png) |
 
 #### [附录4]：如何隐藏“设置”按钮？ 
 
-http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/y1.png
+![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/y1.png)
 
 *说明：* 该按钮目前仅作为演示窗口标题按钮的自定义能力之用，未来将开放自定义功能，目前你可选择隐藏之。
 ```Java
@@ -87,7 +87,7 @@ BeautyEyeLNFHelper.translucencyAtFrameInactive = false;
 
 *`@since v3.4`*
 
-http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/toolbar_bg_paint_contrast.png
+![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/toolbar_bg_paint_contrast.png)
 
 *方法1：*
 ```Java
@@ -123,7 +123,7 @@ UIManager.put("ToolBar.border",new BorderUIResource(bd));
 
 #### [附录8]：如何设置BeantuEye外观下JTabbedPane的左缩进？ 
 
-http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/tab_indent_desc_pic.png
+![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/tab_indent_desc_pic.png)
 
 参见以下代码实现：
 ```Java
@@ -136,7 +136,7 @@ UIManager.put("TabbedPane.tabAreaInsets"
 
 #### [附录9]：如何调置窗体背景全透明并完全隐藏一个窗体的标题栏？ 
 
-http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/screenshots/help_about_trasparent.png
+![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/help_about_trasparent.png)
 
 在你的窗体被setVisible(true)前调用以下代码即可：
 ```Java
@@ -153,19 +153,18 @@ frame.getRootPane().setWindowDecorationStyle(JRootPane.NONE);
 *说明:* 切换输入法导致白屏问题是由于官方的透明API的bug引起，与BeautyEye本身无关。
 
 解决方法参见：
-[http://hi.baidu.com/shenaodong/item/423419d57354feea55347fe5]
+http://hi.baidu.com/shenaodong/item/423419d57354feea55347fe5
 或者
-[http://stackoverflow.com/questions/14374111/input-method-removes-transparent-effect-from-jframe-in-swing]
+http://stackoverflow.com/questions/14374111/input-method-removes-transparent-effect-from-jframe-in-swing
 
-<br>
 ----
 
 #### 附录11：API文档
 
-[http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/doc/api_doc/index.html 在线阅读] or  [http://code.google.com/p/beautyeye/downloads/list 下载all_in_one包]
+[在线阅读](http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/doc/api_doc/index.html) or  [下载all_in_one包](https://github.com/JackJiang2011/beautyeye/archive/3.5.zip)
 
 #### 附录12：为何java1.6.0_10或update 11版不能启用BeautyEye L&F的窗口透明？
-因为该版本存在一个Bug，具体[https://code.google.com/p/beautyeye/wiki/java_1_6_0_u10_BUG_6750920 请看这里].
+因为该版本存在一个Bug，具体[请看这里](https://code.google.com/p/beautyeye/wiki/java_1_6_0_u10_BUG_6750920) .
 
 #### 附录13：关于win7平台下某些java版本上的文本字体发虚的问题说明
 该问题具体请参见 issue 25
