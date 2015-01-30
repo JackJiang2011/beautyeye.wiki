@@ -48,8 +48,7 @@ public static void main(String[] args)
 
 #### [附录2]：有几种窗口边框类型？ 
 
-| *窗口
-边框* | *代码* | *BeautyEye中默认使用* | *效果图* |
+| *窗口边框* | *代码* | *BeautyEye中默认使用* | *效果图* |
 | ---- | ---- | ---- | ---- |
 | 默认 | `FrameBorderStyle.osLookAndFeelDecorated` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x3.png) |
 | 强立体半透明 | `FrameBorderStyle.translucencyAppleLike` | java1.6.0_u10及更高 | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x4.png) ||
