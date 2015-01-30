@@ -23,7 +23,6 @@ public static void main(String[] args)
 }
 ```
 
-<br>
 ----
 
 #### [附录1]：如何定义窗口边框类型？ 
