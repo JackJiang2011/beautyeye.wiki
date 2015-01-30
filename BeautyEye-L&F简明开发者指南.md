@@ -57,8 +57,9 @@ public static void main(String[] args)
 | 普通不透明 | `generalNoTranslucencyShadow` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x2.png) |
 
 #### [附录3]：如何使用不同颜色的按钮？ 
-* `btnInstance.setUI(new BEButtonUI().
-setNormalColor(BEButtonUI.NormalColor.normal));` <br> ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn2.png) 
+* ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn2.png)
+`btnInstance.setUI(new BEButtonUI().
+setNormalColor(BEButtonUI.NormalColor.normal));`  
 *  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.green));` <br> ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn1.png) 
 *  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.lightBlue));`<br> ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn3.png) 
 *  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.blue));` <br> ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn4.png) 
