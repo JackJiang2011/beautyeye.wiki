@@ -49,7 +49,7 @@ public static void main(String[] args)
 #### [附录2]：有几种窗口边框类型？ 
 详见类`org.jb2011.lnf.beautyeye.BeautyEyeLNFHelper.FrameBorderStyle`。
 
-| *窗口边框* | *代码* | *效果图* |
+| *窗口边框* | *代码常量* | *效果图* |
 | ---- | ---- | ---- |
 | 系统默认样式 | `osLookAndFeelDecorated` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x3.png) |
 | 强立体半透明 | `translucencyAppleLike` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x4.png) |
