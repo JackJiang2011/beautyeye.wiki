@@ -59,7 +59,7 @@ public static void main(String[] args)
 #### [附录3]：如何使用不同颜色的按钮？ 
 | *序号* | *代码* | *效果图* |
 | ---- | ---- | ---- |
-| 1 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.normal));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn2.png) |
+| 1 |  `btnInstance.setUI(new BEButtonUI().<br/>setNormalColor(BEButtonUI.NormalColor.normal));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn2.png) |
 | 2 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.green));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn1.png) |
 | 3 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.lightBlue));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn3.png) |
 | 4 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.blue));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn4.png) |
