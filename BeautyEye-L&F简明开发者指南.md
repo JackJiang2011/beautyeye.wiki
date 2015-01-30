@@ -46,7 +46,7 @@ public static void main(String[] args)
 ```
 
 #### [附录2]：有几种窗口边框类型？ 
-详见类`org.jb2011.lnf.beautyeye.BeautyEyeLNFHelper.FrameBorderStyle`。
+> 详见类`org.jb2011.lnf.beautyeye.BeautyEyeLNFHelper.FrameBorderStyle`。
 
 | *窗口边框* | *代码常量* | *效果图* |
 | ---- | ---- | ---- |
@@ -76,9 +76,9 @@ setNormalColor(BEButtonUI.NormalColor.normal));` <br>
 
 ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/y1.png)
 
-*说明：* 该按钮目前仅作为演示窗口标题按钮的自定义能力之用，未来将开放自定义功能，目前你可选择隐藏之。
+> *说明：* 该按钮目前仅作为演示窗口标题按钮的自定义能力之用，未来将开放自定义功能，目前你可选择隐藏之。
 ```Java
-    UIManager.put("RootPane.setupButtonVisible", false);
+UIManager.put("RootPane.setupButtonVisible", false);
 ```
 
 #### [附录5]：如何开启/关闭窗口在不活动时的半透明效果？ 
@@ -110,7 +110,7 @@ UIManager.put("ToolBar.isPaintPlainBackground", Boolean.TRUE);
 toolbarInstance.putClientProperty("ToolBar.isPaintPlainBackground", Boolean.TRUE);
 ```
 
-*说明:* 方法2可以单独控制每一个JToolBar组件，而方法1是全局属性，方法2的优先级高于方法1。
+> *说明:* 方法2可以单独控制每一个JToolBar组件，而方法1是全局属性，方法2的优先级高于方法1。
 
 #### [附录7]：如何自定义JToolBar ui的border？ 
 
@@ -126,7 +126,7 @@ Border bd = new org.jb2011.lnf.beautyeye.ch8_toolbar.BEToolBarUI.ToolBarBorder(
 UIManager.put("ToolBar.border",new BorderUIResource(bd));
 ```
 
-*说明:* 以上代码必须在 “`BeautyEyeLNFHelper.launchBeautyEyeLNF();`” 之后执行方能起效哦。
+> *说明:* 以上代码必须在 “`BeautyEyeLNFHelper.launchBeautyEyeLNF();`” 之后执行方能起效哦。
 
 #### [附录8]：如何设置BeantuEye外观下JTabbedPane的左缩进？ 
 
@@ -139,7 +139,7 @@ UIManager.put("TabbedPane.tabAreaInsets"
 	, new javax.swing.plaf.InsetsUIResource(3,20,2,20));
 ```
 
-*说明:* 以上代码必须在 “`BeautyEyeLNFHelper.launchBeautyEyeLNF();`” 之后执行方能起效哦。
+> *说明:* 以上代码必须在 “`BeautyEyeLNFHelper.launchBeautyEyeLNF();`” 之后执行方能起效哦。
 
 #### [附录9]：如何调置窗体背景全透明并完全隐藏一个窗体的标题栏？ 
 
@@ -153,27 +153,25 @@ AWTUtilities.setWindowOpaque(frame, false);
 frame.getRootPane().setWindowDecorationStyle(JRootPane.NONE);
 ```
 
-*说明:* 以上代码适用于所有处于非系统窗体标题栏的情况，包括官方MetalLookAndFeel外观等。
+> *说明:* 以上代码适用于所有处于非系统窗体标题栏的情况，包括官方MetalLookAndFeel外观等。
 
 #### [附录10]：如何解决切换输入法导致白屏的问题？ 
 
-*说明:* 切换输入法导致白屏问题是由于官方的透明API的bug引起，与BeautyEye本身无关。
+>　*说明:* 切换输入法导致白屏问题是由于官方的透明API的bug引起，与BeautyEye本身无关。
 
 解决方法参见：
 http://hi.baidu.com/shenaodong/item/423419d57354feea55347fe5
 或者
 http://stackoverflow.com/questions/14374111/input-method-removes-transparent-effect-from-jframe-in-swing
 
-----
-
-#### 附录11：API文档
+#### [附录11]：API文档
 
 [在线阅读](http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/doc/api_doc/index.html) or  [下载all_in_one包](https://github.com/JackJiang2011/beautyeye/archive/3.5.zip)
 
-#### 附录12：为何java1.6.0_10或update 11版不能启用BeautyEye L&F的窗口透明？
+#### [附录12]：为何java1.6.0_10或update 11版不能启用BeautyEye L&F的窗口透明？
 因为该版本存在一个Bug，具体[请看这里](https://code.google.com/p/beautyeye/wiki/java_1_6_0_u10_BUG_6750920) .
 
-#### 附录13：关于win7平台下某些java版本上的文本字体发虚的问题说明
+#### [附录13]：关于win7平台下某些java版本上的文本字体发虚的问题说明
 该问题具体请参见 issue 25
 
 *解决方案：*
@@ -223,8 +221,8 @@ for (int i = 0; i < DEFAULT_FONT.length; i++)
 	UIManager.put(DEFAULT_FONT[i],new Font("微软雅黑", Font.PLAIN,14));
 ```
 
-#### 附录14：关于使用了BeautyEye后窗口的contentPane变成全透明的说明
+#### [附录14]：关于使用了BeautyEye后窗口的contentPane变成全透明的说明
 
 首先申明这不是BeautyEye的bug，这其实是官方窗口透明API的实现，JFrame（包括JDialog）的contentPane实质就是JPanel，它被认为是窗口的一部分，官方窗口透明API在透明窗口其它部件的同时也把它透明了（我没看过源码，目前还不能确切的说），但这是合理的，因为它将能实现你还没想到的全透明场景。
 
-*解决办法：* 在contentPane上再加一层JPanel即可。
+> *解决办法：* 在contentPane上再加一层JPanel即可。
