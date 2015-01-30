@@ -57,14 +57,13 @@ public static void main(String[] args)
 | 普通不透明 | `generalNoTranslucencyShadow` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/x2.png) |
 
 #### [附录3]：如何使用不同颜色的按钮？ 
-
-| *序号* | *代码* | *BeautyEye中默认* | *效果图* |
-| ---- | ---- | ---- | ---- |
-| 1 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.normal));` | YES | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn2.png) |
-| 2 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.green));` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn1.png) |
-| 3 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.lightBlue));` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn3.png) |
-| 4 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.blue));` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn4.png) |
-| 5 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.red));` |  | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn5.png) |
+| *序号* | *代码* | *效果图* |
+| ---- | ---- | ---- |
+| 1 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.normal));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn2.png) |
+| 2 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.green));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn1.png) |
+| 3 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.lightBlue));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn3.png) |
+| 4 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.blue));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn4.png) |
+| 5 |  `btnInstance.setUI(new BEButtonUI().setNormalColor(BEButtonUI.NormalColor.red));` | ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/btn5.png) |
 
 #### [附录4]：如何隐藏“设置”按钮？ 
 
