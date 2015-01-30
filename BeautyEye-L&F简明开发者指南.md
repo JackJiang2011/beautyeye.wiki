@@ -77,6 +77,7 @@ setNormalColor(BEButtonUI.NormalColor.normal));` <br>
 ![](https://raw.githubusercontent.com/JackJiang2011/beautyeye/master/screenshots/y1.png)
 
 > *说明：* 该按钮目前仅作为演示窗口标题按钮的自定义能力之用，未来将开放自定义功能，目前你可选择隐藏之。
+
 ```Java
 UIManager.put("RootPane.setupButtonVisible", false);
 ```
@@ -157,7 +158,7 @@ frame.getRootPane().setWindowDecorationStyle(JRootPane.NONE);
 
 #### [附录10]：如何解决切换输入法导致白屏的问题？ 
 
->　*说明:* 切换输入法导致白屏问题是由于官方的透明API的bug引起，与BeautyEye本身无关。
+> *说明:* 切换输入法导致白屏问题是由于官方的透明API的bug引起，与BeautyEye本身无关。
 
 解决方法参见：
 http://hi.baidu.com/shenaodong/item/423419d57354feea55347fe5
@@ -168,10 +169,10 @@ http://stackoverflow.com/questions/14374111/input-method-removes-transparent-eff
 
 [在线阅读](http://beautyeye.googlecode.com/svn/trunk/beautyeye_lnf/doc/api_doc/index.html) or  [下载all_in_one包](https://github.com/JackJiang2011/beautyeye/archive/3.5.zip)
 
-#### [附录12]：为何java1.6.0_10或update 11版不能启用BeautyEye L&F的窗口透明？
+#### [附录12]：为何java1.6.0u10或u11版不能启用BE L&F的窗口透明？
 因为该版本存在一个Bug，具体[请看这里](https://code.google.com/p/beautyeye/wiki/java_1_6_0_u10_BUG_6750920) .
 
-#### [附录13]：关于win7平台下某些java版本上的文本字体发虚的问题说明
+#### [附录13]：win7平台下某些java版本上字体发虚的问题说明
 该问题具体请参见 issue 25
 
 *解决方案：*
@@ -221,7 +222,7 @@ for (int i = 0; i < DEFAULT_FONT.length; i++)
 	UIManager.put(DEFAULT_FONT[i],new Font("微软雅黑", Font.PLAIN,14));
 ```
 
-#### [附录14]：关于使用了BeautyEye后窗口的contentPane变成全透明的说明
+#### [附录14]：关于使用BeautyEye后窗体的contentPane全透明的说明
 
 首先申明这不是BeautyEye的bug，这其实是官方窗口透明API的实现，JFrame（包括JDialog）的contentPane实质就是JPanel，它被认为是窗口的一部分，官方窗口透明API在透明窗口其它部件的同时也把它透明了（我没看过源码，目前还不能确切的说），但这是合理的，因为它将能实现你还没想到的全透明场景。
 
