@@ -41,7 +41,7 @@
 6、JFileChooser中的JComboxBox因使用的自定义renderer导致与be LNF很不搭<br>
 <br>
 ### v3.1 更新说明<br>
-发布于：`2012-09-15 17:00`
+发布于：`2012-09-15 17:00`<br>
 <br>
 【解决的Bug】<br>
 1、[兼容性问题]java1.6早期版本中，DefaultTableCellHeaderRenderer中不存在getColumnSortOrder(..)方法的问题<br>
