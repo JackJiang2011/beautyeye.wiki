@@ -11,8 +11,8 @@
 ### v3.3 更新说明
 发布于：`2012-09-25 15:17`
 
-【解决的Bug】
-1、【Issue 37】解决某些情况下WindowTranslucencyHelper.setWindowOpaque中w.getBackground()为null导致透明失败的问题
+【解决的Bug】<br>
+[1]【Issue 37】解决某些情况下WindowTranslucencyHelper.setWindowOpaque中w.getBackground()为null导致透明失败的问题
 2、【Issue 38】放置于主面板不同方向上的JToolBar的border得到了优化，修正了NORTH以外方向的border挤的问题
 3、【Issue 39】TabbedPaneUI的选中tab上左边的条灰色竖线（图没弄好！）
 4、【Issue 41】窗口icon与title在垂直方向上有几个像素的偏移
