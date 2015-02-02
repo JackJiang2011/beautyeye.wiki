@@ -23,5 +23,6 @@
 | 15 | jre-6u31-windows-i586 | windows 7 | OK |
 | 16 | jdk-7u1-windows-i586 | windows xp/windows 7 | OK |
 | 17 | jdk-7u6-windows-i586 | windows xp/windows 7 | OK |
+| 18 :v: | jdk-7u75-windows-i586 | windows 7 | OK |
 
 <b>注：以上测试环境和JRE版本是目前创始者力所能及的所有了，希望得到开发者的反馈，谢谢。</b>
